@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/*.xcworkspace
+*.jks
+*.keystore
